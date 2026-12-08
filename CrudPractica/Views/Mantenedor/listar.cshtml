@@ -1,0 +1,45 @@
+﻿@model List<CrudPractica.Models.contactoModel>
+@{
+    ViewData["Title"] = "listar";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="card">
+    <div class="card-header">
+        Lista de Contactos
+    </div>
+    <div class="card-body">
+        <a asp-action="guardar" asp-controller="Mantenedor" class="btn btn-success">
+            Crear Nuevo
+        </a>
+        <hr />
+        <table class="table table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Teléfono</th>
+                    <th>Correo</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.nombre</td>
+                        <td>@item.telefono</td>
+                        <td>@item.correo</td>
+                        <td>
+                            <a asp-action="actualizar" asp-controller="Mantenedor" asp-route-id="@item.id" class="btn btn-primary btn-sm">
+                                Editar
+                            </a>
+                            <a asp-action="eliminar" asp-controller="Mantenedor" asp-route-id="@item.id" class="btn btn-danger btn-sm">
+                                Eliminar
+                            </a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

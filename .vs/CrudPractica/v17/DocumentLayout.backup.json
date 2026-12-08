@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|c:\\users\\felix\\onedrive\\escritorio\\crudpractica\\crudpractica\\views\\mantenedor\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|solutionrelative:crudpractica\\views\\mantenedor\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|c:\\users\\felix\\onedrive\\escritorio\\crudpractica\\crudpractica\\controllers\\mantenedorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|solutionrelative:crudpractica\\controllers\\mantenedorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|c:\\users\\felix\\onedrive\\escritorio\\crudpractica\\crudpractica\\datos\\contactodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|solutionrelative:crudpractica\\datos\\contactodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|c:\\users\\felix\\onedrive\\escritorio\\crudpractica\\crudpractica\\views\\mantenedor\\actualizar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|solutionrelative:crudpractica\\views\\mantenedor\\actualizar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|c:\\users\\felix\\onedrive\\escritorio\\crudpractica\\crudpractica\\views\\mantenedor\\listar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|solutionrelative:crudpractica\\views\\mantenedor\\listar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|c:\\users\\felix\\onedrive\\escritorio\\crudpractica\\crudpractica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|solutionrelative:crudpractica\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|c:\\users\\felix\\onedrive\\escritorio\\crudpractica\\crudpractica\\crudpractica.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|solutionrelative:crudpractica\\crudpractica.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|c:\\users\\felix\\onedrive\\escritorio\\crudpractica\\crudpractica\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|solutionrelative:crudpractica\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|c:\\users\\felix\\onedrive\\escritorio\\crudpractica\\crudpractica\\datos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|solutionrelative:crudpractica\\datos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|c:\\users\\felix\\onedrive\\escritorio\\crudpractica\\crudpractica\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|solutionrelative:crudpractica\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|c:\\users\\felix\\onedrive\\escritorio\\crudpractica\\crudpractica\\crudpractica.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|solutionrelative:crudpractica\\crudpractica.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|c:\\users\\felix\\onedrive\\escritorio\\crudpractica\\crudpractica\\views\\mantenedor\\guardar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{89410179-65CE-40D5-8489-F66395FC7EC8}|CrudPractica\\CrudPractica.csproj|solutionrelative:crudpractica\\views\\mantenedor\\guardar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "eliminar.cshtml",
+              "DocumentMoniker": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Views\\Mantenedor\\eliminar.cshtml",
+              "RelativeDocumentMoniker": "CrudPractica\\Views\\Mantenedor\\eliminar.cshtml",
+              "ToolTip": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Views\\Mantenedor\\eliminar.cshtml",
+              "RelativeToolTip": "CrudPractica\\Views\\Mantenedor\\eliminar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T20:38:22.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "actualizar.cshtml",
+              "DocumentMoniker": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Views\\Mantenedor\\actualizar.cshtml",
+              "RelativeDocumentMoniker": "CrudPractica\\Views\\Mantenedor\\actualizar.cshtml",
+              "ToolTip": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Views\\Mantenedor\\actualizar.cshtml",
+              "RelativeToolTip": "CrudPractica\\Views\\Mantenedor\\actualizar.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T20:25:20.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MantenedorController.cs",
+              "DocumentMoniker": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Controllers\\MantenedorController.cs",
+              "RelativeDocumentMoniker": "CrudPractica\\Controllers\\MantenedorController.cs",
+              "ToolTip": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Controllers\\MantenedorController.cs*",
+              "RelativeToolTip": "CrudPractica\\Controllers\\MantenedorController.cs*",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAowEAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T21:33:10.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "listar.cshtml",
+              "DocumentMoniker": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Views\\Mantenedor\\listar.cshtml",
+              "RelativeDocumentMoniker": "CrudPractica\\Views\\Mantenedor\\listar.cshtml",
+              "ToolTip": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Views\\Mantenedor\\listar.cshtml",
+              "RelativeToolTip": "CrudPractica\\Views\\Mantenedor\\listar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T21:52:57.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "contactoDatos.cs",
+              "DocumentMoniker": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Datos\\contactoDatos.cs",
+              "RelativeDocumentMoniker": "CrudPractica\\Datos\\contactoDatos.cs",
+              "ToolTip": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Datos\\contactoDatos.cs",
+              "RelativeToolTip": "CrudPractica\\Datos\\contactoDatos.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAAwGYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T21:29:28.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Program.cs",
+              "RelativeDocumentMoniker": "CrudPractica\\Program.cs",
+              "ToolTip": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Program.cs",
+              "RelativeToolTip": "CrudPractica\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T22:06:18.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CrudPractica",
+              "DocumentMoniker": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\CrudPractica.csproj",
+              "RelativeDocumentMoniker": "CrudPractica\\CrudPractica.csproj",
+              "ToolTip": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\CrudPractica.csproj",
+              "RelativeToolTip": "CrudPractica\\CrudPractica.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-08T19:43:40.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CrudPractica\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CrudPractica\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T19:58:24.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Datos\\Conexion.cs",
+              "RelativeDocumentMoniker": "CrudPractica\\Datos\\Conexion.cs",
+              "ToolTip": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Datos\\Conexion.cs",
+              "RelativeToolTip": "CrudPractica\\Datos\\Conexion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T22:31:19.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\appsettings.json",
+              "RelativeDocumentMoniker": "CrudPractica\\appsettings.json",
+              "ToolTip": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\appsettings.json",
+              "RelativeToolTip": "CrudPractica\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-07T22:28:22.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CrudPractica",
+              "DocumentMoniker": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\CrudPractica.csproj",
+              "RelativeDocumentMoniker": "CrudPractica\\CrudPractica.csproj",
+              "ToolTip": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\CrudPractica.csproj",
+              "RelativeToolTip": "CrudPractica\\CrudPractica.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-08T19:47:43.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "guardar.cshtml",
+              "DocumentMoniker": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Views\\Mantenedor\\guardar.cshtml",
+              "RelativeDocumentMoniker": "CrudPractica\\Views\\Mantenedor\\guardar.cshtml",
+              "ToolTip": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\Views\\Mantenedor\\guardar.cshtml",
+              "RelativeToolTip": "CrudPractica\\Views\\Mantenedor\\guardar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-07T21:54:50.046Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

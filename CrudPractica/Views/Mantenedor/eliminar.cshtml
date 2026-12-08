@@ -1,0 +1,23 @@
+﻿@model CrudPractica.Models.contactoModel
+@{
+    ViewData["Title"] = "eliminar";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="card">
+    <div class="card-header">
+        Eliminar Contacto
+    </div>
+    <div class="card-body">
+        <form asp-action="eliminar" asp-controller="Mantenedor" method="post">
+            <input asp-for="id" type="hidden" />
+
+            <div class="alert alert-danger" role="alert">
+                ¿Deseas eliminar el contacto: <strong>@Html.DisplayTextFor(m => m.nombre)</strong>?
+            </div>
+
+            <button type="submit" class="btn btn-danger">Eliminar</button>
+            <a asp-action="listar" asp-controller="Mantenedor" class="btn btn-warning">Volver a la lista</a>
+        </form>
+    </div>
+</div>
