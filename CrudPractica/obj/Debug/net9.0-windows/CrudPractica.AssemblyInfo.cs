@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CrudPractica")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+969b54017b4eac50462e492df1742c76b1cdcb89")]
 [assembly: System.Reflection.AssemblyProductAttribute("CrudPractica")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CrudPractica")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

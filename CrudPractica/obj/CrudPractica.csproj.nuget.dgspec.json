@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\CrudPractica.csproj": {}
+    "C:\\Users\\felix\\OneDrive\\Escritorio\\CRUD_asp.net_core\\CrudPractica\\CrudPractica.csproj": {}
   },
   "projects": {
-    "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\CrudPractica.csproj": {
+    "C:\\Users\\felix\\OneDrive\\Escritorio\\CRUD_asp.net_core\\CrudPractica\\CrudPractica.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\CrudPractica.csproj",
+        "projectUniqueName": "C:\\Users\\felix\\OneDrive\\Escritorio\\CRUD_asp.net_core\\CrudPractica\\CrudPractica.csproj",
         "projectName": "CrudPractica",
-        "projectPath": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\CrudPractica.csproj",
+        "projectPath": "C:\\Users\\felix\\OneDrive\\Escritorio\\CRUD_asp.net_core\\CrudPractica\\CrudPractica.csproj",
         "packagesPath": "C:\\Users\\felix\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\obj\\",
+        "outputPath": "C:\\Users\\felix\\OneDrive\\Escritorio\\CRUD_asp.net_core\\CrudPractica\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

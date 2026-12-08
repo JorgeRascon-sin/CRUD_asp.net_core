@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "VWWmw/lTyvE=",
+  "dgSpecHash": "OkwJtkyGskQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\felix\\OneDrive\\Escritorio\\CrudPractica\\CrudPractica\\CrudPractica.csproj",
+  "projectFilePath": "C:\\Users\\felix\\OneDrive\\Escritorio\\CRUD_asp.net_core\\CrudPractica\\CrudPractica.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\felix\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\felix\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",
